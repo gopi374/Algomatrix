@@ -103,6 +103,8 @@ export default function App() {
 
       <footer className="app-footer">
         Hand-crafted with curiosity for learning algorithms step by step — Algomatrix
+        <br />
+        Made by ❤️<a style={{ textDecoration: "none", color: "#e07a5f" }} href='https://gopibanjara.netlify.app/'>~gopi</a>
       </footer>
     </div>
   );
